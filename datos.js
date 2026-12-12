@@ -83,7 +83,7 @@ const PRACTICA = {
 
   // Documento de las planificaciones en formato flipbook (Heyzine, Issuu, Drive…)
   flipbook: {
-    embed: "https://heyzine.com/flip-book/cf55ab5730.html",
+    embed: "",
     enlace: 
   },
 
